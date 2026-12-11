@@ -42,7 +42,7 @@ subprojects {
     }
 
     android {
-        namespace = "com.example"
+        namespace = "com.tural.cloudstream"
 
         defaultConfig {
             minSdk = 21
